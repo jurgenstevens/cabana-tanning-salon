@@ -1,0 +1,23 @@
+header { position: fixed; top: 0; left: 0; width: 100%; background-color: rgba(18,18,18,0.92); backdrop-filter: blur(6px); z-index: 800; border-bottom: 1px solid #E8763A; }
+ul { list-style: none; margin: 0; padding: 0; }
+.header-inner { max-width: 1150px; margin: 0 auto; padding: 0.85rem 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.logo-mark { font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 1.5rem; color: #F5F5F2; }
+.desktop-nav { display: none; }
+.desktop-nav ul { display: flex; gap: 2.2rem; }
+.desktop-nav a { color: #e6e6e0; text-decoration: none; font-family: "Inter", sans-serif; font-size: 0.85rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; }
+.desktop-nav a:hover { color: #E8763A; }
+.cta-button {
+  display: none; background-color: #E8763A; color: #121212; text-decoration: none;
+  font-family: "Inter", sans-serif; font-weight: 700; font-size: 0.85rem; padding: 0.65rem 1.2rem; border-radius: 999px;
+}
+.cta-button:hover { background-color: #f0895a; }
+.hamburger-wrapper { display: block; }
+.mobile-nav { background-color: #0d0d0d; }
+.mobile-nav ul { display: flex; flex-direction: column; align-items: center; gap: 1rem; padding: 1rem 0; }
+.mobile-nav a { color: #F5F5F2; text-decoration: none; font-family: "Inter", sans-serif; text-transform: uppercase; font-size: 0.85rem; }
+@media (min-width: 768px) {
+  .desktop-nav { display: block; }
+  .cta-button { display: inline-block; }
+  .hamburger-wrapper { display: none; }
+  .mobile-nav { display: none; }
+}

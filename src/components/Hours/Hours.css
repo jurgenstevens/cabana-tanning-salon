@@ -1,0 +1,7 @@
+.hours { background-color: #121212; color: #F5F5F2; padding: 3rem 1.25rem; }
+.hours .section-eyebrow { font-family: "Inter", sans-serif; font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: #E8763A; margin: 0 0 0.4rem; }
+.hours h2 { font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 2rem; margin: 0 0 1.75rem; }
+.hours-list { list-style: none; margin: 0 auto; padding: 0; max-width: 360px; text-align: left; }
+.hours-list li { display: flex; justify-content: space-between; font-family: "Inter", sans-serif; font-size: 0.95rem; padding: 0.6rem 0; border-bottom: 1px dashed #333; }
+.hours-list li span:first-child { font-weight: 600; }
+.hours-list li span:last-child { color: #c9c6bf; }
